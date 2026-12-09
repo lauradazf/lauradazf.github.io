@@ -1010,11 +1010,10 @@ lamp.addEventListener('click',()=>{const t=isDark()?'light':'dark';const go=()=>
 
 
 /* Toca-fitas: toca escondido pelo YouTube quando o site permite; se não, abre a música no YouTube */
-const TAPE=[['Slow Dancing','V','q313IJq4YSc'],['Snooze','SZA','pD98i1RTl9k'],['Japanese Denim','Daniel Caesar','9DyMw_ily_k'],['Bed Chem','Sabrina Carpenter','67D2qkA8a24'],
- ['Come back to me','RM','P-Cl-VfYMXI'],['Love On The Brain','Rihanna','hZ1rle-ny0k'],['Pink + White','Frank Ocean','N9GXZD8y-bg'],['Feel My Rhythm','Red Velvet','2Glkxc4SoeQ'],
- ['Dancing In The Flames','The Weeknd','xtrCQiLEIcU'],['Guilty as Sin?','Taylor Swift','lTa70TcZ0AI'],['Stay','Post Malone','DOOpH6aQQwI'],['The 30th','Billie Eilish','DX9PJ3KWaLI'],
- ['Sure Thing','Miguel','r0EF4nqhNHY'],['Harleys In Hawaii','Katy Perry','srXDMzK_GZc'],['Ode To The Mets','The Strokes','b192NDS2uL4'],['Best Mistake','Ariana Grande','EBFBxFwohKE'],
- ['Miserable at Best','Mayday Parade','ntOTLLp2pVo']];
+const TAPE=[['Slow Dancing','V','bvEVxyzlQyQ'],['Snooze','SZA','pD98i1RTl9k'],['Best Part','Daniel Caesar & H.E.R.','lIOd8KQCLLc'],['Bed Chem','Sabrina Carpenter','Ml22AOgIwbM'],
+ ['Come back to me','RM','hbPvi0miNyg'],['Love On The Brain','Rihanna','PDrZj09L2ZQ'],['Pink + White','Frank Ocean','eABz7Dz6WBY'],['Feel My Rhythm','Red Velvet','2Glkxc4SoeQ'],
+ ['Dancing In The Flames','The Weeknd','GIrH2g3KAjc'],['Guilty as Sin?','Taylor Swift','eW10lSVwJIM'],['Stay','Post Malone','DkkOMNQYOA8'],['The 30th','Billie Eilish','ssYOUSrUhLI'],
+ ['Sure Thing','Miguel','uXQUeBzPnYM'],['Harleys In Hawaii','Katy Perry','xk9sL2j9Gv8'],['Miserable at Best','Mayday Parade','ntOTLLp2pVo']];
 let tk=0,ytP=null,ytReady=false,playing=false;const AMBIENT=20,EARS=85;let userVol=AMBIENT;
 const radio=document.getElementById('radio'),PLAY='<path d="M2 1l7 4-7 4z"/>',PAUSE='<path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/>';
 function showTrack(){try{markNow()}catch(e){}document.getElementById('rTitle').textContent=TAPE[tk][0];document.getElementById('rArtist').textContent=TAPE[tk][1]}
